@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matthew Plasabas| Front-End Developer</title>
+    <meta
+      name="description"
+      content="Portfolio website for a beginner front-end developer showcasing projects, skills, and contact information."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#home" class="brand">Matthew<span>Dev</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Hello, I’m Matthew Plasabas</p>
+            <h1>Beginner Front-End Developer</h1>
+            <p class="lead">
+              I build clean, effficient and user-friendly websites that look great and work well on
+              every screen.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-secondary" href="#contact">Hire Me</a>
+            </div>
+            <ul class="mini-stats" aria-label="Quick facts">
+              <li><strong>1+</strong><span>Years learning</span></li>
+              <li><strong>5</strong><span>Projects built</span></li>
+              <li><strong>100%</strong><span>Creative focus</span></li>
+            </ul>
+          </div>
+
+          <div class="hero-card" aria-label="Profile summary card">
+            <div class="profile-badge">Available for work</div>
+            <div class="profile-visual">
+              <div class="avatar">MP</div>
+            </div>
+            <div class="card-details">
+              <h2>Frontend Focus</h2>
+              <p>HTML • CSS • JavaScript • Responsive Design • Canva</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">About me</p>
+            <h2>Building simple, modern experiences</h2>
+          </div>
+          <div class="about-grid">
+            <div>
+              <p>
+                I’m a front-end developer who enjoys turning ideas into
+                visually appealing and easy-to-use websites. I focus on writing code
+                that is clean, accessible, and responsive.
+              </p>
+              <p>
+                I love learning new tools, practicing UI design, and creating projects
+                that help people solve real problems online.
+              </p>
+            </div>
+            <div class="about-box">
+              <h3>What I value</h3>
+              <ul>
+                <li>Clear structure and readable code</li>
+                <li>Good visual hierarchy and design</li>
+                <li>Fast and mobile-friendly experiences</li>
+                <li>Continuous learning and improvement</li>
+                <li>Keen Observation</li>
+                <li>Communication Skills</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section muted">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Skills</p>
+            <h2>Tools I use to build interfaces</h2>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card">
+              <span class="icon">💻</span>
+              <h3>HTML</h3>
+              <p>Semantic structure and accessible page layout.</p>
+            </article>
+            <article class="skill-card">
+              <span class="icon">🎨</span>
+              <h3>CSS</h3>
+              <p>Responsive styling, colors, and polish.</p>
+            </article>
+            <article class="skill-card">
+              <span class="icon">⚙️</span>
+              <h3>JavaScript</h3>
+              <p>Simple interactivity, data handling, and UX improvements.</p>
+            </article>
+            <article class="skill-card">
+              <span class="icon">📱</span>
+              <h3>Responsive Design</h3>
+              <p>Layouts that adapt smoothly across devices.</p>
+            </article>
+            <article class="skill-card">
+              <span class="icon">🎨</span>
+              <h3>Canva</h3>
+              <p>Designing visually appealing graphics and layouts.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Projects</p>
+            <h2>Recent work and practice builds</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-image project-one"></div>
+              <div class="project-content">
+                <h3>Waddy Daddy</h3>
+                <p>
+                  A Restaurant website built to practice layout, spacing, and responsive design principles. 
+                </p>
+                <a href="#">View Project</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image project-two"></div>
+              <div class="project-content">
+                <h3>Portfolio Site</h3>
+                <p>
+                  A personal portfolio focused on clean typography, visual balance, and
+                  smooth browsing across mobile and desktop screens.
+                </p>
+                <a href="#">View Project</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image project-three"></div>
+              <div class="project-content">
+                <h3>CEU Library inventory system</h3>
+                <p>
+                  A simple inventory management system for a CEU library, featuring book tracking and user management.
+                </p>
+                <a href="https://library.ceu.edu.ph/home">View Project</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image project-three"></div>
+              <div class="project-content">
+                <h3>Telcom Live Content, Inc Quality Assurance analyst / Front-End Developer</h3>
+                <a href="https://www.mobilemoney.ph/aboutus.php">View Project</a>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <div class="project-image project-three"></div>
+              <div class="project-content">
+                <h3>CEU Makati Cloud-Based Record Management System</h3>
+                <a href="#">View Project</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+
+      <section id="contact" class="section contact">
+        <div class="container contact-box">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let's work together</h2>
+          </div>
+          <a class="btn btn-primary" href="mailto:jmplasabsa@gmail.com">jmplasabas@gmail.com</a>
+          <a class="btn btn-primary" href="tel:+639276266511">+639276266511</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>© <span id="year"></span> Matthew Plasabas</p>
+        <div class="socials">
+          <a href="https://github.com/ojamskie" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
